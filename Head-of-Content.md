@@ -25,6 +25,11 @@ Working with the Head of Recruitment (to be able to place this information in th
 
 At least one tutorial should be based off the [repronim (reproducible neuroimaging) teaching materials](http://www.repronim.org/teach.html)
 
+If you want to lead discussion groups to learn material, here are some relevant readings/opinionated guides:
+- [2020 opinionated guide on leading discussions](https://github.com/brainhack-uiowa/2020-brainhack/blob/master/reflections/opinionated_guide.md)
+- [10 quick tips for delivering programming lessons](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007433)
+- [Carpentries development handbook](https://cdh.carpentries.org/)
+
 ### Remind people/Setup Space for Unconference
 
 Unconferences are little talks given by participants about problems/topics that come up during the brainhack that someone could help provide more context for or talk about something they found interesting.
