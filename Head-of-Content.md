@@ -10,6 +10,7 @@ The brainhack community, however, has moved to [mattermost](https://mattermost.b
 
 ### Organize Pre Brainhack Workshops
 
+[2020 Reference](https://github.com/brainhack-uiowa/python-novice-inflammation-colab)
 [2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/4)
 
 Working with the Head of Recruitment (to be able to place this information in the registration form), decide what will be covered before the brainhack, when, and where physical meet-ups will be (if there are office hours and or in-person workshops)
