@@ -11,7 +11,7 @@ As noted in the reference, we may wish to add questions about programming abilit
 
 ### Contact People to give Ignite Talks/Project Pitches
 
-This should be done at least a month before the event.
+This should be done at least a couple months before the event (ideally around 5-6).
 
 [2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/3)
 
@@ -29,6 +29,8 @@ Potential people to contact:
 - Joel Bruss
 - Chris Kovach
 - Rainbo Hultman
+- Dorit Kliemann
+- Jiefeng Jiang
 
 We would like to have faculty buy-in and encourage others to bring in problems they are having in lab/cool projects they are working on to give people ideas on how they can spend their time at a brainhack.
 
