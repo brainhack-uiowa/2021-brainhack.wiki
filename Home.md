@@ -1,4 +1,4 @@
-Welcome to the 2020-brainhack wiki!
+Welcome to the 2021-brainhack wiki!
 
 Please see the [onboarding page](https://github.com/brainhack-uiowa/2020-brainhack/wiki/Committee-Member-Onboarding) if you are a committee member.
 
