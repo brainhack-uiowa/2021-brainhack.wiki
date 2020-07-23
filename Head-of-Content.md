@@ -4,7 +4,7 @@
 
 This will be the main means of communication during the event and for questions about workshops. (work with head of recruitment to field questions).
 
-For 2019, we created the slack workspace `2019uibrainhack.slack.com` (ask james-kent@uiowa.edu for invite to see as reference).
+For 2019, we created the slack workspace `2019uibrainhack.slack.com` (ask tien-tong@uiowa.edu for invite to see as reference).
 
 The brainhack community, however, has moved to [mattermost](https://mattermost.brainhack.org/signup_user_complete/?id=orpd9qqjb7gqpnwg5k1fdagrqa), so we may wish to switch over so participants can access the broader brainhack community.
 
